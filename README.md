@@ -10,8 +10,8 @@
 ## 安裝
 
 1. 從 Releases 下載最新的 `LoopCam.exe`，放進可以寫入的資料夾，例如桌面上的 `LoopCam`。
-2. 從 [gyan.dev](https://www.gyan.dev/ffmpeg/builds/) 下載 FFmpeg 的 release essentials 版，把裡面的 `ffmpeg.exe` 放進同一個資料夾。
-3. 開啟 `LoopCam.exe`，在「設定」選擇攝影機和存放資料夾。
+2. 開啟 `LoopCam.exe`。第一次會自動下載錄影元件 [FFmpeg](https://github.com/GyanD/codexffmpeg/releases/tag/9.0.2)（約 36 MB），需要網路。
+3. 在「設定」選擇攝影機和存放資料夾。
 
 需要 64 位元的 Windows 10 或 11。
 
